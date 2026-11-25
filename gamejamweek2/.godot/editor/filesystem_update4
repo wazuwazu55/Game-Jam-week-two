@@ -2,3 +2,4 @@ res://Scenes/Main_Game.tscn
 res://Scenes/MainMenu.tscn
 res://Scripts/MainMenu.gd
 res://Scripts/In_Game.gd
+res://Scenes/inventory_screen.tscn

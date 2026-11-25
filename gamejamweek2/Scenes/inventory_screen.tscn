@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://mb4f7243v6dk"]
 
+[ext_resource type="Texture2D" uid="uid://btwgeu3vqkf8g" path="res://Temp_Inv.png" id="1_strtq"]
+
 [node name="Inventory" type="Control" unique_id=277028565]
 layout_mode = 3
 anchors_preset = 15
@@ -7,3 +9,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="TempInv" type="Sprite2D" parent="." unique_id=1740264551]
+position = Vector2(349, 199)
+scale = Vector2(3.492, 4)
+texture = ExtResource("1_strtq")
