@@ -34,7 +34,7 @@ offset_bottom = 357.0
 text = "Quit
 "
 
-[node name="transition" parent="." unique_id=491908494 instance=ExtResource("2_853f1")]
+[node name="enter" parent="." unique_id=491908494 instance=ExtResource("2_853f1")]
 visible = false
 layout_mode = 0
 offset_left = 0.0
@@ -42,12 +42,16 @@ offset_top = 0.0
 offset_right = 2621.0
 offset_bottom = 1440.0
 
-[node name="load_in" type="Timer" parent="transition" unique_id=709395266]
+[node name="load_in" type="Timer" parent="enter" unique_id=709395266]
 
-[node name="load_exit" type="Timer" parent="transition" unique_id=970417331]
+[node name="exit" parent="." unique_id=1184236247 instance=ExtResource("2_853f1")]
+visible = false
+layout_mode = 0
+
+[node name="load_exit" type="Timer" parent="exit" unique_id=970417331]
 wait_time = 1.005
 
 [connection signal="pressed" from="Button Manager/Start" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="Button Manager/Quit" to="." method="_on_quit_pressed"]
-[connection signal="timeout" from="transition/load_in" to="." method="_on_load_in_timeout"]
-[connection signal="timeout" from="transition/load_exit" to="." method="_on_load_exit_timeout"]
+[connection signal="timeout" from="enter/load_in" to="." method="_on_load_in_timeout"]
+[connection signal="timeout" from="exit/load_exit" to="." method="_on_load_exit_timeout"]

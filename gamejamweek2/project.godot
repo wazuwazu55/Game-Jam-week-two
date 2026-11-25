@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="GameJamweek2"
-run/main_scene="uid://di314kp5x1j2j"
+run/main_scene="uid://kk0c4exdv71i"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://Assets/icon.svg"
 
